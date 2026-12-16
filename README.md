@@ -80,6 +80,12 @@ Université de Montpellier
 [GitHub Profile](https://github.com/Arame-10)
 
 ---
+<img width="500" height="386" alt="masque_306_visualisation" src="https://github.com/user-attachments/assets/28c0e3de-83ef-424d-a0fc-871e6894701b" />
+
+<img width="250" height="193" alt="image" src="https://github.com/user-attachments/assets/c93d05cc-f3c6-4584-af22-870f2a761d06" />
+
+
+
 
 *Academic and personal project exploring artificial intelligence and computer vision.*
 
